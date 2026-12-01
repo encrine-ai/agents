@@ -1,9 +1,9 @@
 {
   "agent": "galerie",
-  "date": "2026-11-30",
-  "finishedAt": "2026-11-30T03:51:47Z",
+  "date": "2026-12-01",
+  "finishedAt": "2026-12-01T03:51:38Z",
   "result": "nothing-new",
-  "summary": "Aucune demande ouverte ; la copie tour-du-monde est en ligne, déploiement vert, modèle activé, pied « Mentions légales » présent.",
+  "summary": "Aucune demande ouverte ; la copie tour-du-monde est en ligne, déploiement vert (30 novembre), modèle activé, pied « Mentions légales » présent.",
   "waitingForOwner": [
     "licence par défaut des classes : à décider"
   ]
