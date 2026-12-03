@@ -1,7 +1,7 @@
 {
   "agent": "moteur",
-  "date": "2026-12-02",
-  "finishedAt": "2026-12-02T01:50:43Z",
+  "date": "2026-12-03",
+  "finishedAt": "2026-12-03T01:51:17Z",
   "result": "nothing-new",
   "summary": "Aucune remontée ouverte ni PR de lot sur encrine-ai/moteur ; tour-du-monde à jour (eabfb93), moteur à 78a03c0.",
   "waitingForOwner": []
