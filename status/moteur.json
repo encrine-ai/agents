@@ -1,8 +1,8 @@
 {
   "agent": "moteur",
-  "date": "2026-12-07",
-  "finishedAt": "2026-12-07T01:51:01Z",
+  "date": "2026-12-08",
+  "finishedAt": "2026-12-08T01:50:44Z",
   "result": "nothing-new",
-  "summary": "Aucune remontée ouverte ni PR de lot sur encrine-ai/moteur ; tour-du-monde à jour (eabfb93), moteur à 78a03c0. Le passage du 6 n'a été remis à la session que le 7 : un seul passage pour les deux nuits.",
+  "summary": "Aucune remontée ouverte ni PR de lot sur encrine-ai/moteur ; tour-du-monde à jour (eabfb93), moteur à 78a03c0.",
   "waitingForOwner": []
 }
